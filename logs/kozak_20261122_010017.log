@@ -1,0 +1,56 @@
+01:00:17.423 INFO    [MainThread] === KoZak запущен, лог: C:\Users\fedor\OneDrive\Desktop\koZak\logs\kozak_20261122_010017.log ===
+01:00:17.446 INFO    [MainThread] Python 3.13.5 | Windows 10.0.26200
+01:00:17.460 INFO    [MainThread] пакет PySide6 6.12.0
+01:00:17.462 INFO    [MainThread] пакет vosk 0.3.45
+01:00:17.463 INFO    [MainThread] пакет sounddevice 0.5.6
+01:00:17.466 INFO    [MainThread] пакет requests 2.34.2
+01:00:17.466 INFO    [MainThread] APP_DIR=C:\Users\fedor\OneDrive\Desktop\koZak
+01:00:17.466 INFO    [MainThread] config: {"host": "http://localhost:11434", "model": "qwen2.5:1.5b", "lang": "ru", "workspace": "C:\\Users\\fedor\\KoZak", "wake_words": ["козак", "казак", "кузак", "козаки", "казаки", "козака", "казака", "kozak", "cossack", "cozak"], "command_timeout_sec": 10, "input_device": null}
+01:00:17.467 INFO    [MainThread] содержимое models/: []
+01:00:17.468 INFO    [MainThread] модель ru: НЕ НАЙДЕНА
+01:00:17.468 INFO    [MainThread] модель en: НЕ НАЙДЕНА
+01:00:17.778 INFO    [MainThread] устройства по умолчанию (вход, выход): [1, 4]
+01:00:17.781 INFO    [MainThread]   вход[0] Переназначение звуковых устр. - Input | каналов=2 | частота=44100.0 | hostapi=0
+01:00:17.781 INFO    [MainThread]   вход[1] Микрофон (H898 Wireless headset | каналов=1 | частота=44100.0 | hostapi=0
+01:00:17.781 INFO    [MainThread]   вход[2] Микрофон (Realtek(R) Audio) | каналов=2 | частота=44100.0 | hostapi=0
+01:00:17.781 INFO    [MainThread]   вход[6] Первичный драйвер записи звука | каналов=2 | частота=44100.0 | hostapi=1
+01:00:17.781 INFO    [MainThread]   вход[7] Микрофон (H898 Wireless headset) | каналов=1 | частота=44100.0 | hostapi=1
+01:00:17.781 INFO    [MainThread]   вход[8] Микрофон (Realtek(R) Audio) | каналов=2 | частота=44100.0 | hostapi=1
+01:00:17.781 INFO    [MainThread]   вход[14] Микрофон (H898 Wireless headset) | каналов=2 | частота=48000.0 | hostapi=2
+01:00:17.782 INFO    [MainThread]   вход[15] Микрофон (Realtek(R) Audio) | каналов=2 | частота=48000.0 | hostapi=2
+01:00:17.782 INFO    [MainThread]   вход[17] Микрофон (H898 Wireless headset) | каналов=1 | частота=48000.0 | hostapi=3
+01:00:17.782 INFO    [MainThread]   вход[18] Стерео микшер (Realtek HD Audio Stereo input) | каналов=2 | частота=48000.0 | hostapi=3
+01:00:17.782 INFO    [MainThread]   вход[19] Микрофон (Realtek HD Audio Mic input) | каналов=2 | частота=44100.0 | hostapi=3
+01:00:17.782 INFO    [MainThread]   вход[22] Динамик ПК (Realtek HD Audio 2nd output with HAP) | каналов=2 | частота=44100.0 | hostapi=3
+01:00:17.782 INFO    [MainThread]   вход[25] Динамик ПК (Realtek HD Audio output with HAP) | каналов=2 | частота=44100.0 | hostapi=3
+01:00:17.782 INFO    [MainThread]   вход[26] Микрофон (VDVAD Wave) | каналов=1 | частота=48000.0 | hostapi=3
+01:00:19.904 INFO    [MainThread] ollama: HTTP 200, модели: ['qwen2.5:1.5b', 'llama3.2:1b', 'hf.co/mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF:Q4_K_M']
+01:00:22.368 INFO    [Dummy-1] скачиваю модель ru: https://alphacephei.com/vosk/models/vosk-model-small-ru-0.22.zip
+01:00:30.829 INFO    [Dummy-1] модель ru скачана: C:\Users\fedor\OneDrive\Desktop\koZak\models\vosk-model-small-ru-0.22
+01:00:30.835 INFO    [Dummy-1] скачиваю модель en: https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip
+01:00:38.151 INFO    [Dummy-1] модель en скачана: C:\Users\fedor\OneDrive\Desktop\koZak\models\vosk-model-small-en-us-0.15
+01:00:38.827 INFO    [Dummy-1] модель ru загружена: C:\Users\fedor\OneDrive\Desktop\koZak\models\vosk-model-small-ru-0.22
+01:00:38.920 INFO    [Dummy-1] [ru] слово активации 'козак' есть в словаре модели: True
+01:00:38.920 INFO    [Dummy-1] [ru] слово активации 'казак' есть в словаре модели: True
+01:00:38.921 INFO    [Dummy-1] [ru] слово активации 'козаки' есть в словаре модели: True
+01:00:38.921 INFO    [Dummy-1] [ru] слово активации 'казаки' есть в словаре модели: True
+01:00:38.921 INFO    [Dummy-1] [ru] слово активации 'козака' есть в словаре модели: True
+01:00:38.921 INFO    [Dummy-1] [ru] слово активации 'казака' есть в словаре модели: True
+01:00:38.921 INFO    [Dummy-1] [ru] слово активации 'кузак' есть в словаре модели: False
+01:00:38.923 INFO    [Dummy-1] [ru] грамматика активации: ["козак", "казак", "козаки", "казаки", "козака", "казака", "[unk]"]
+01:00:39.315 INFO    [Dummy-1] модель en загружена: C:\Users\fedor\OneDrive\Desktop\koZak\models\vosk-model-small-en-us-0.15
+01:00:39.462 INFO    [Dummy-1] [en] слово активации 'kozak' есть в словаре модели: True
+01:00:39.462 INFO    [Dummy-1] [en] слово активации 'cossack' есть в словаре модели: True
+01:00:39.463 INFO    [Dummy-1] [en] слово активации 'cossacks' есть в словаре модели: True
+01:00:39.463 INFO    [Dummy-1] [en] слово активации 'cozak' есть в словаре модели: False
+01:00:39.464 INFO    [Dummy-1] [en] грамматика активации: ["kozak", "cossack", "cossacks", "[unk]"]
+01:00:39.665 INFO    [Dummy-1] микрофон открыт: device=None, default=[1, 4]
+01:00:39.666 INFO    [Dummy-1] слушаю; слова активации: ['козак', 'казак', 'кузак', 'козаки', 'казаки', 'козака', 'казака', 'kozak', 'cossack', 'cozak']
+01:00:44.687 DEBUG   [Dummy-1] mic: rms=0 peak=3 mode=idle paused=False
+01:00:48.687 INFO    [Dummy-1] ручной запуск (кнопка микрофона)
+01:00:49.687 DEBUG   [Dummy-1] mic: rms=0 peak=1 mode=command paused=False
+01:00:51.687 WARNING [Dummy-1] Микрофон не даёт сигнала (тишина). Проверь устройство ввода в Windows или задай input_device в config.json
+01:00:53.943 INFO    [Dummy-1] команда: '' (сырой текст: '')
+01:00:54.937 DEBUG   [Dummy-1] mic: rms=0 peak=1 mode=command paused=False
+01:00:57.937 INFO    [Dummy-1] ручной запуск (кнопка микрофона)
+01:01:00.160 INFO    [MainThread] выход

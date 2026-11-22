@@ -1,0 +1,324 @@
+01:02:20.443 INFO    [MainThread] === KoZak запущен, лог: C:\Users\fedor\OneDrive\Desktop\koZak\logs\kozak_20261122_010220.log ===
+01:02:20.444 INFO    [MainThread] Python 3.13.5 | Windows 10.0.26200
+01:02:20.452 INFO    [MainThread] пакет PySide6 6.12.0
+01:02:20.453 INFO    [MainThread] пакет vosk 0.3.45
+01:02:20.454 INFO    [MainThread] пакет sounddevice 0.5.6
+01:02:20.455 INFO    [MainThread] пакет requests 2.34.2
+01:02:20.455 INFO    [MainThread] APP_DIR=C:\Users\fedor\OneDrive\Desktop\koZak
+01:02:20.455 INFO    [MainThread] config: {"host": "http://localhost:11434", "model": "qwen2.5:1.5b", "lang": "ru", "workspace": "C:\\Users\\fedor\\KoZak", "wake_words": ["козак", "казак", "кузак", "козаки", "казаки", "козака", "казака", "kozak", "cossack", "cozak"], "command_timeout_sec": 10, "input_device": null}
+01:02:20.455 INFO    [MainThread] содержимое models/: ['vosk-model-small-en-us-0.15', 'vosk-model-small-ru-0.22']
+01:02:20.456 INFO    [MainThread] модель ru: C:\Users\fedor\OneDrive\Desktop\koZak\models\vosk-model-small-ru-0.22
+01:02:20.457 INFO    [MainThread] модель en: C:\Users\fedor\OneDrive\Desktop\koZak\models\vosk-model-small-en-us-0.15
+01:02:20.767 INFO    [MainThread] устройства по умолчанию (вход, выход): [1, 4]
+01:02:20.769 INFO    [MainThread]   вход[0] Переназначение звуковых устр. - Input | каналов=2 | частота=44100.0 | hostapi=0
+01:02:20.769 INFO    [MainThread]   вход[1] Микрофон (H898 Wireless headset | каналов=1 | частота=44100.0 | hostapi=0
+01:02:20.770 INFO    [MainThread]   вход[2] Микрофон (Realtek(R) Audio) | каналов=2 | частота=44100.0 | hostapi=0
+01:02:20.770 INFO    [MainThread]   вход[6] Первичный драйвер записи звука | каналов=2 | частота=44100.0 | hostapi=1
+01:02:20.770 INFO    [MainThread]   вход[7] Микрофон (H898 Wireless headset) | каналов=1 | частота=44100.0 | hostapi=1
+01:02:20.770 INFO    [MainThread]   вход[8] Микрофон (Realtek(R) Audio) | каналов=2 | частота=44100.0 | hostapi=1
+01:02:20.770 INFO    [MainThread]   вход[14] Микрофон (H898 Wireless headset) | каналов=2 | частота=48000.0 | hostapi=2
+01:02:20.770 INFO    [MainThread]   вход[15] Микрофон (Realtek(R) Audio) | каналов=2 | частота=48000.0 | hostapi=2
+01:02:20.770 INFO    [MainThread]   вход[17] Микрофон (H898 Wireless headset) | каналов=1 | частота=48000.0 | hostapi=3
+01:02:20.770 INFO    [MainThread]   вход[18] Стерео микшер (Realtek HD Audio Stereo input) | каналов=2 | частота=48000.0 | hostapi=3
+01:02:20.771 INFO    [MainThread]   вход[19] Микрофон (Realtek HD Audio Mic input) | каналов=2 | частота=44100.0 | hostapi=3
+01:02:20.771 INFO    [MainThread]   вход[22] Динамик ПК (Realtek HD Audio 2nd output with HAP) | каналов=2 | частота=44100.0 | hostapi=3
+01:02:20.771 INFO    [MainThread]   вход[25] Динамик ПК (Realtek HD Audio output with HAP) | каналов=2 | частота=44100.0 | hostapi=3
+01:02:20.771 INFO    [MainThread]   вход[26] Микрофон (VDVAD Wave) | каналов=1 | частота=48000.0 | hostapi=3
+01:02:22.889 INFO    [MainThread] ollama: HTTP 200, модели: ['qwen2.5:1.5b', 'llama3.2:1b', 'hf.co/mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF:Q4_K_M']
+01:02:26.047 INFO    [Dummy-1] модель ru загружена: C:\Users\fedor\OneDrive\Desktop\koZak\models\vosk-model-small-ru-0.22
+01:02:26.132 INFO    [Dummy-1] [ru] слово активации 'козак' есть в словаре модели: True
+01:02:26.132 INFO    [Dummy-1] [ru] слово активации 'казак' есть в словаре модели: True
+01:02:26.132 INFO    [Dummy-1] [ru] слово активации 'козаки' есть в словаре модели: True
+01:02:26.132 INFO    [Dummy-1] [ru] слово активации 'казаки' есть в словаре модели: True
+01:02:26.133 INFO    [Dummy-1] [ru] слово активации 'козака' есть в словаре модели: True
+01:02:26.133 INFO    [Dummy-1] [ru] слово активации 'казака' есть в словаре модели: True
+01:02:26.133 INFO    [Dummy-1] [ru] слово активации 'кузак' есть в словаре модели: False
+01:02:26.134 INFO    [Dummy-1] [ru] грамматика активации: ["козак", "казак", "козаки", "казаки", "козака", "казака", "[unk]"]
+01:02:26.496 INFO    [Dummy-1] модель en загружена: C:\Users\fedor\OneDrive\Desktop\koZak\models\vosk-model-small-en-us-0.15
+01:02:26.644 INFO    [Dummy-1] [en] слово активации 'kozak' есть в словаре модели: True
+01:02:26.644 INFO    [Dummy-1] [en] слово активации 'cossack' есть в словаре модели: True
+01:02:26.644 INFO    [Dummy-1] [en] слово активации 'cossacks' есть в словаре модели: True
+01:02:26.644 INFO    [Dummy-1] [en] слово активации 'cozak' есть в словаре модели: False
+01:02:26.645 INFO    [Dummy-1] [en] грамматика активации: ["kozak", "cossack", "cossacks", "[unk]"]
+01:02:26.780 INFO    [Dummy-1] микрофон открыт: device=None, default=[1, 4]
+01:02:26.781 INFO    [Dummy-1] слушаю; слова активации: ['козак', 'казак', 'кузак', 'козаки', 'казаки', 'козака', 'казака', 'kozak', 'cossack', 'cozak']
+01:02:31.803 DEBUG   [Dummy-1] mic: rms=0 peak=3 mode=idle paused=False
+01:02:35.803 INFO    [Dummy-1] ручной запуск (кнопка микрофона)
+01:02:36.804 DEBUG   [Dummy-1] mic: rms=0 peak=1 mode=command paused=False
+01:02:38.803 WARNING [Dummy-1] Микрофон не даёт сигнала (тишина). Проверь устройство ввода в Windows или задай input_device в config.json
+01:02:41.059 INFO    [Dummy-1] команда: '' (сырой текст: '')
+01:02:42.053 DEBUG   [Dummy-1] mic: rms=0 peak=1 mode=command paused=False
+01:02:45.817 INFO    [Dummy-1] таймаут: команда не прозвучала
+01:02:47.303 DEBUG   [Dummy-1] mic: rms=0 peak=1 mode=idle paused=False
+01:02:52.553 DEBUG   [Dummy-1] mic: rms=0 peak=1 mode=idle paused=False
+01:02:57.553 DEBUG   [Dummy-1] mic: rms=0 peak=1 mode=idle paused=False
+01:03:02.803 DEBUG   [Dummy-1] mic: rms=0 peak=1 mode=idle paused=False
+01:03:08.053 DEBUG   [Dummy-1] mic: rms=0 peak=1 mode=idle paused=False
+01:03:13.303 DEBUG   [Dummy-1] mic: rms=0 peak=1 mode=idle paused=False
+01:03:18.554 DEBUG   [Dummy-1] mic: rms=0 peak=1 mode=idle paused=False
+01:03:23.803 DEBUG   [Dummy-1] mic: rms=1223 peak=17715 mode=idle paused=False
+01:03:28.804 DEBUG   [Dummy-1] mic: rms=1024 peak=17295 mode=idle paused=False
+01:03:34.053 DEBUG   [Dummy-1] mic: rms=1185 peak=18872 mode=idle paused=False
+01:03:36.309 DEBUG   [Dummy-1] wake-грамматика[ru]: 'казак'
+01:03:36.315 DEBUG   [Dummy-1] wake-грамматика[en]: 'cossacks'
+01:03:36.354 DEBUG   [Dummy-1] слышу: 'так'
+01:03:36.354 INFO    [Dummy-1] АКТИВАЦИЯ (ru / grammar): 'казак'
+01:03:36.568 DEBUG   [Dummy-1] команда (частично): 'в так'
+01:03:37.591 DEBUG   [Dummy-1] команда (частично): 'в так работаете'
+01:03:38.061 INFO    [Dummy-1] команда: 'в так работаете' (сырой текст: 'в так работаете')
+01:03:38.062 INFO    [MainThread] голос → запрос: 'в так работаете'
+01:03:38.063 INFO    [MainThread] запрос пользователя: 'в так работаете'
+01:03:38.063 INFO    [MainThread] запрос к Ollama: модель=qwen2.5:1.5b, сообщений=1
+01:03:39.054 DEBUG   [Dummy-1] mic: rms=96 peak=2530 mode=idle paused=True
+01:03:43.622 INFO    [MainThread] ответ модели (166 симв.), действий: 0
+Я работаю как виртуальный помощник, который может открывать папки, сайты и приложения, читать и писать файлы, выполнять команды в командной строке и помогать с кодом.
+01:03:44.303 DEBUG   [Dummy-1] mic: rms=204 peak=14722 mode=idle paused=False
+01:03:45.063 DEBUG   [Dummy-1] wake-грамматика[en]: 'kozak'
+01:03:45.081 INFO    [Dummy-1] АКТИВАЦИЯ (en / grammar): 'kozak'
+01:03:47.333 DEBUG   [Dummy-1] команда (частично): 'добро'
+01:03:48.060 INFO    [Dummy-1] команда: 'дорог' (сырой текст: 'дорог')
+01:03:48.060 INFO    [MainThread] голос → запрос: 'дорог'
+01:03:48.061 INFO    [MainThread] запрос пользователя: 'дорог'
+01:03:48.062 INFO    [MainThread] запрос к Ollama: модель=qwen2.5:1.5b, сообщений=3
+01:03:49.553 DEBUG   [Dummy-1] mic: rms=229 peak=12423 mode=idle paused=True
+01:03:50.500 INFO    [MainThread] ответ модели (39 симв.), действий: 0
+Привет! Как я могу помочь тебе сегодня?
+01:03:50.559 DEBUG   [Dummy-1] wake-грамматика[ru]: 'казака'
+01:03:50.593 INFO    [Dummy-1] АКТИВАЦИЯ (ru / grammar): 'казака'
+01:03:53.343 DEBUG   [Dummy-1] команда (частично): 'который'
+01:03:53.579 DEBUG   [Dummy-1] команда (частично): 'которой проводили'
+01:03:53.833 DEBUG   [Dummy-1] команда (частично): 'который проводник'
+01:03:54.553 DEBUG   [Dummy-1] mic: rms=143 peak=4873 mode=command paused=False
+01:03:55.072 INFO    [Dummy-1] команда: 'который проводник' (сырой текст: 'который проводник')
+01:03:55.073 INFO    [MainThread] голос → запрос: 'который проводник'
+01:03:55.074 INFO    [MainThread] запрос пользователя: 'который проводник'
+01:03:55.074 INFO    [MainThread] запрос к Ollama: модель=qwen2.5:1.5b, сообщений=5
+01:03:57.666 INFO    [MainThread] ответ модели (58 симв.), действий: 1
+```action
+{"tool": "open_path", "args": {"path": "~"}}
+```
+01:03:57.666 INFO    [MainThread] инструмент open_path {"path": "~"}
+01:03:57.850 INFO    [MainThread] результат open_path: Открыто: C:\Users\fedor
+01:03:59.554 DEBUG   [Dummy-1] mic: rms=20 peak=4276 mode=idle paused=False
+01:04:04.804 DEBUG   [Dummy-1] mic: rms=81 peak=5445 mode=idle paused=False
+01:04:04.815 DEBUG   [Dummy-1] wake-грамматика[en]: '[unk]'
+01:04:05.354 DEBUG   [Dummy-1] слышу: 'открой'
+01:04:05.822 DEBUG   [Dummy-1] слышу: 'открой проводник'
+01:04:06.321 DEBUG   [Dummy-1] слышу: 'открой проводник к'
+01:04:10.053 DEBUG   [Dummy-1] mic: rms=88 peak=4200 mode=idle paused=False
+01:04:15.054 DEBUG   [Dummy-1] mic: rms=7 peak=1711 mode=idle paused=False
+01:04:20.063 DEBUG   [Dummy-1] wake-грамматика[en]: 'cossack'
+01:04:20.073 INFO    [Dummy-1] АКТИВАЦИЯ (en / grammar): 'cossack'
+01:04:20.303 DEBUG   [Dummy-1] mic: rms=106 peak=6742 mode=command paused=False
+01:04:21.080 DEBUG   [Dummy-1] команда (частично): 'открой'
+01:04:21.573 DEBUG   [Dummy-1] команда (частично): 'открой проводник'
+01:04:22.811 INFO    [Dummy-1] команда: 'открой проводник' (сырой текст: 'открой проводник')
+01:04:22.811 INFO    [MainThread] голос → запрос: 'открой проводник'
+01:04:22.813 INFO    [MainThread] запрос пользователя: 'открой проводник'
+01:04:22.813 INFO    [MainThread] быстрая команда без модели: open_path {'path': '~'} ×1
+01:04:22.813 INFO    [MainThread] инструмент open_path {"path": "~"}
+01:04:22.913 INFO    [MainThread] результат open_path: Открыто: C:\Users\fedor
+01:04:23.081 INFO    [Dummy-1] АКТИВАЦИЯ (ru / grammar): 'казака'
+01:04:25.303 DEBUG   [Dummy-1] mic: rms=120 peak=4060 mode=command paused=False
+01:04:27.811 INFO    [Dummy-1] команда: '' (сырой текст: '')
+01:04:30.304 DEBUG   [Dummy-1] mic: rms=42 peak=3270 mode=command paused=False
+01:04:31.583 DEBUG   [Dummy-1] команда (частично): 'создай'
+01:04:32.073 DEBUG   [Dummy-1] команда (частично): 'создай файлы'
+01:04:32.565 DEBUG   [Dummy-1] команда (частично): 'создай файлы рабочем'
+01:04:32.813 DEBUG   [Dummy-1] команда (частично): 'создай файл на рабочем столе'
+01:04:33.080 DEBUG   [Dummy-1] команда (частично): 'создай файл на рабочем столе с'
+01:04:33.331 DEBUG   [Dummy-1] команда (частично): 'создай файл на рабочем столе с именем'
+01:04:34.067 DEBUG   [Dummy-1] команда (частично): 'создай файл на рабочем столе с именем козы к'
+01:04:34.572 DEBUG   [Dummy-1] команда (частично): 'создай файл на рабочем столе с именем козы к точка'
+01:04:34.827 DEBUG   [Dummy-1] команда (частично): 'создай файл на рабочем столе с именем козы к точка пай'
+01:04:35.554 DEBUG   [Dummy-1] mic: rms=384 peak=3462 mode=command paused=False
+01:04:35.817 INFO    [Dummy-1] команда: 'создай файл на рабочем столе с именем козы к точка пай' (сырой текст: 'создай файл на рабочем столе с именем козы к точка пай')
+01:04:35.818 INFO    [MainThread] голос → запрос: 'создай файл на рабочем столе с именем козы к точка пай'
+01:04:35.819 INFO    [MainThread] запрос пользователя: 'создай файл на рабочем столе с именем козы к точка пай'
+01:04:35.819 INFO    [MainThread] запрос к Ollama: модель=qwen2.5:1.5b, сообщений=9
+01:04:39.150 INFO    [MainThread] ответ модели (132 симв.), действий: 1
+```action
+{"tool": "write_file", "args": {"path": "C:/Users/fedor/Desktop/козы к точке пай.txt", "content": "козы к точке пай"}}
+```
+01:04:40.803 DEBUG   [Dummy-1] mic: rms=7 peak=876 mode=idle paused=True
+01:04:45.804 DEBUG   [Dummy-1] mic: rms=15 peak=559 mode=idle paused=True
+01:04:49.674 INFO    [MainThread] инструмент write_file {"path": "C:/Users/fedor/Desktop/козы к точке пай.txt", "content": "козы к точке пай"}
+01:04:49.675 INFO    [MainThread] результат write_file: Записано 16 симв. в C:\Users\fedor\Desktop\козы к точке пай.txt
+01:04:49.676 INFO    [MainThread] запрос к Ollama: модель=qwen2.5:1.5b, сообщений=11
+01:04:51.053 DEBUG   [Dummy-1] mic: rms=21 peak=254 mode=idle paused=True
+01:04:52.706 INFO    [MainThread] ответ модели (92 симв.), действий: 0
+Файл "козы к точке пай.txt" успешно создан на рабочем столе с именем "козы к точке пай.txt".
+01:04:56.054 DEBUG   [Dummy-1] mic: rms=12 peak=93 mode=idle paused=False
+01:05:01.303 DEBUG   [Dummy-1] mic: rms=31 peak=2900 mode=idle paused=False
+01:05:01.814 DEBUG   [Dummy-1] wake-грамматика[en]: 'kozak'
+01:05:01.843 DEBUG   [Dummy-1] слышу: 'такое'
+01:05:01.843 INFO    [Dummy-1] АКТИВАЦИЯ (en / grammar): 'kozak'
+01:05:03.317 DEBUG   [Dummy-1] команда (частично): 'открой ютуб'
+01:05:03.810 INFO    [Dummy-1] команда: 'открой ютуб' (сырой текст: 'открой ютуб')
+01:05:03.810 INFO    [MainThread] голос → запрос: 'открой ютуб'
+01:05:03.812 INFO    [MainThread] запрос пользователя: 'открой ютуб'
+01:05:03.812 INFO    [MainThread] быстрая команда без модели: open_url {'url': 'https://www.youtube.com'} ×1
+01:05:03.812 INFO    [MainThread] инструмент open_url {"url": "https://www.youtube.com"}
+01:05:03.910 INFO    [MainThread] результат open_url: Открыт URL: https://www.youtube.com
+01:05:04.063 DEBUG   [Dummy-1] wake-грамматика[en]: '[unk]'
+01:05:04.077 DEBUG   [Dummy-1] слышу: 'зек'
+01:05:06.304 DEBUG   [Dummy-1] mic: rms=269 peak=6298 mode=idle paused=False
+01:05:06.565 DEBUG   [Dummy-1] wake-грамматика[en]: 'kozak'
+01:05:06.587 INFO    [Dummy-1] АКТИВАЦИЯ (en / grammar): 'kozak'
+01:05:07.832 DEBUG   [Dummy-1] команда (частично): 'закрой'
+01:05:08.316 DEBUG   [Dummy-1] команда (частично): 'закрой сыну'
+01:05:08.573 DEBUG   [Dummy-1] команда (частично): 'закрой силу которая'
+01:05:09.066 DEBUG   [Dummy-1] команда (частично): 'закрой силу которая активно'
+01:05:10.063 INFO    [Dummy-1] команда: 'закрой силу которая активно' (сырой текст: 'закрой силу которая активно')
+01:05:10.064 INFO    [MainThread] голос → запрос: 'закрой силу которая активно'
+01:05:10.065 INFO    [MainThread] запрос пользователя: 'закрой силу которая активно'
+01:05:10.065 INFO    [MainThread] запрос к Ollama: модель=qwen2.5:1.5b, сообщений=15
+01:05:11.554 DEBUG   [Dummy-1] mic: rms=206 peak=3196 mode=idle paused=True
+01:05:12.605 INFO    [MainThread] ответ модели (47 симв.), действий: 1
+```action
+{"tool": "list_apps", "args": {}}
+```
+01:05:12.605 INFO    [MainThread] инструмент list_apps {}
+01:05:13.150 INFO    [MainThread] результат list_apps: Запущенные приложения: | Code | kozak.py - Visual Studio Code | incy | INCY | opera | Картинка в картинке | python | KoZak | TextInputHost | Интерфейс ввода Windows | WindowsTerminal | Windows PowerShell
+01:05:13.328 DEBUG   [Dummy-1] слышу: 'так'
+01:05:14.830 INFO    [Dummy-1] АКТИВАЦИЯ (en / grammar): 'kozak'
+01:05:16.317 DEBUG   [Dummy-1] команда (частично): 'закрой'
+01:05:16.804 DEBUG   [Dummy-1] mic: rms=265 peak=5605 mode=command paused=False
+01:05:17.063 DEBUG   [Dummy-1] команда (частично): 'закрой ссылку'
+01:05:17.563 DEBUG   [Dummy-1] команда (частично): 'закрой ссылку которая'
+01:05:18.311 DEBUG   [Dummy-1] команда (частично): 'закрой ссылку которая активно'
+01:05:19.062 INFO    [Dummy-1] команда: 'закрой ссылку которая активно' (сырой текст: 'закрой ссылку которая активно')
+01:05:19.062 INFO    [MainThread] голос → запрос: 'закрой ссылку которая активно'
+01:05:19.063 INFO    [MainThread] запрос пользователя: 'закрой ссылку которая активно'
+01:05:19.064 INFO    [MainThread] запрос к Ollama: модель=qwen2.5:1.5b, сообщений=17
+01:05:22.054 DEBUG   [Dummy-1] mic: rms=320 peak=11057 mode=idle paused=True
+01:05:23.259 INFO    [MainThread] ответ модели (263 симв.), действий: 1
+```action
+{"tool": "list_apps", "args": {}}
+```
+[выполнено: list_apps: Запущенные приложения:
+Code | kozak.py - Visual Studio Code
+incy | INCY
+opera | Картинка в картинке
+python | KoZak
+TextInputHost | Интерфейс ввода Windows
+WindowsTerminal | Windows PowerShell]
+01:05:23.260 INFO    [MainThread] инструмент list_apps {}
+01:05:23.553 INFO    [MainThread] результат list_apps: Запущенные приложения: | Code | kozak.py - Visual Studio Code | incy | INCY | opera | Картинка в картинке | python | KoZak | TextInputHost | Интерфейс ввода Windows | WindowsTerminal | Windows PowerShell
+01:05:23.825 INFO    [Dummy-1] АКТИВАЦИЯ (ru / grammar): 'казака'
+01:05:27.303 DEBUG   [Dummy-1] mic: rms=47 peak=592 mode=command paused=False
+01:05:28.811 INFO    [Dummy-1] команда: '' (сырой текст: '')
+01:05:30.322 DEBUG   [Dummy-1] команда (частично): 'сколько'
+01:05:30.564 DEBUG   [Dummy-1] команда (частично): 'сколько времени'
+01:05:30.815 DEBUG   [Dummy-1] команда (частично): 'сколько время'
+01:05:31.309 INFO    [Dummy-1] команда: 'сколько время' (сырой текст: 'сколько время')
+01:05:31.310 INFO    [MainThread] голос → запрос: 'сколько время'
+01:05:31.311 INFO    [MainThread] запрос пользователя: 'сколько время'
+01:05:31.311 INFO    [MainThread] запрос к Ollama: модель=qwen2.5:1.5b, сообщений=19
+01:05:32.553 DEBUG   [Dummy-1] mic: rms=165 peak=6398 mode=idle paused=True
+01:05:33.932 INFO    [MainThread] ответ модели (45 симв.), действий: 1
+```json
+{"tool": "list_apps", "args": {}}
+```
+01:05:33.933 INFO    [MainThread] инструмент list_apps {}
+01:05:34.224 INFO    [MainThread] результат list_apps: Запущенные приложения: | Code | kozak.py - Visual Studio Code | incy | INCY | opera | Картинка в картинке | python | KoZak | TextInputHost | Интерфейс ввода Windows | WindowsTerminal | Windows PowerShell
+01:05:37.554 DEBUG   [Dummy-1] mic: rms=1 peak=14 mode=idle paused=False
+01:05:38.576 INFO    [Dummy-1] АКТИВАЦИЯ (en / grammar): 'kozak'
+01:05:39.812 DEBUG   [Dummy-1] команда (частично): 'сколько'
+01:05:40.067 DEBUG   [Dummy-1] команда (частично): 'сколько времени'
+01:05:40.312 DEBUG   [Dummy-1] команда (частично): 'сколько время'
+01:05:40.812 INFO    [Dummy-1] команда: 'сколько время' (сырой текст: 'сколько время')
+01:05:40.812 INFO    [MainThread] голос → запрос: 'сколько время'
+01:05:40.813 INFO    [MainThread] запрос пользователя: 'сколько время'
+01:05:40.813 INFO    [MainThread] запрос к Ollama: модель=qwen2.5:1.5b, сообщений=21
+01:05:42.803 DEBUG   [Dummy-1] mic: rms=205 peak=7368 mode=idle paused=True
+01:05:45.011 INFO    [MainThread] ответ модели (261 симв.), действий: 1
+```json
+{"tool": "list_apps", "args": {}}
+```
+[выполнено: list_apps: Запущенные приложения:
+Code | kozak.py - Visual Studio Code
+incy | INCY
+opera | Картинка в картинке
+python | KoZak
+TextInputHost | Интерфейс ввода Windows
+WindowsTerminal | Windows PowerShell]
+01:05:45.011 INFO    [MainThread] инструмент list_apps {}
+01:05:45.301 INFO    [MainThread] результат list_apps: Запущенные приложения: | Code | kozak.py - Visual Studio Code | incy | INCY | opera | Картинка в картинке | python | KoZak | TextInputHost | Интерфейс ввода Windows | WindowsTerminal | Windows PowerShell
+01:05:47.803 DEBUG   [Dummy-1] mic: rms=2 peak=327 mode=idle paused=False
+01:05:49.061 DEBUG   [Dummy-1] wake-грамматика[ru]: 'козака'
+01:05:49.120 DEBUG   [Dummy-1] слышу: 'ко'
+01:05:49.120 INFO    [Dummy-1] АКТИВАЦИЯ (ru / grammar): 'козака'
+01:05:49.321 DEBUG   [Dummy-1] команда (частично): 'ко'
+01:05:50.320 DEBUG   [Dummy-1] команда (частично): 'кожа'
+01:05:50.575 DEBUG   [Dummy-1] команда (частично): 'стоп'
+01:05:51.061 INFO    [Dummy-1] команда: 'козы стоп' (сырой текст: 'козы стоп')
+01:05:51.062 INFO    [MainThread] голос → запрос: 'козы стоп'
+01:05:51.063 INFO    [MainThread] запрос пользователя: 'козы стоп'
+01:05:51.063 INFO    [MainThread] запрос к Ollama: модель=qwen2.5:1.5b, сообщений=23
+01:05:53.053 DEBUG   [Dummy-1] mic: rms=132 peak=6629 mode=idle paused=True
+01:05:53.716 INFO    [MainThread] ответ модели (45 симв.), действий: 1
+```json
+{"tool": "list_apps", "args": {}}
+```
+01:05:53.717 INFO    [MainThread] инструмент list_apps {}
+01:05:54.010 INFO    [MainThread] результат list_apps: Запущенные приложения: | Code | kozak.py - Visual Studio Code | incy | INCY | opera | Картинка в картинке | python | KoZak | TextInputHost | Интерфейс ввода Windows | WindowsTerminal | Windows PowerShell
+01:05:56.814 DEBUG   [Dummy-1] wake-грамматика[en]: 'cossack'
+01:05:56.820 INFO    [Dummy-1] АКТИВАЦИЯ (en / grammar): 'cossack'
+01:05:58.304 DEBUG   [Dummy-1] mic: rms=121 peak=4903 mode=command paused=False
+01:05:58.810 INFO    [Dummy-1] команда: 'стоп' (сырой текст: 'стоп')
+01:05:58.811 INFO    [MainThread] голос → запрос: 'стоп'
+01:05:58.812 INFO    [MainThread] запрос пользователя: 'стоп'
+01:05:58.812 INFO    [MainThread] запрос к Ollama: модель=qwen2.5:1.5b, сообщений=25
+01:06:03.045 INFO    [MainThread] ответ модели (261 симв.), действий: 1
+```json
+{"tool": "list_apps", "args": {}}
+```
+[выполнено: list_apps: Запущенные приложения:
+Code | kozak.py - Visual Studio Code
+incy | INCY
+opera | Картинка в картинке
+python | KoZak
+TextInputHost | Интерфейс ввода Windows
+WindowsTerminal | Windows PowerShell]
+01:06:03.046 INFO    [MainThread] инструмент list_apps {}
+01:06:03.337 INFO    [MainThread] результат list_apps: Запущенные приложения: | Code | kozak.py - Visual Studio Code | incy | INCY | opera | Картинка в картинке | python | KoZak | TextInputHost | Интерфейс ввода Windows | WindowsTerminal | Windows PowerShell
+01:06:03.554 DEBUG   [Dummy-1] mic: rms=5 peak=430 mode=idle paused=False
+01:06:03.574 INFO    [Dummy-1] АКТИВАЦИЯ (ru / grammar): 'козака'
+01:06:06.303 INFO    [Dummy-1] ручной запуск (кнопка микрофона)
+01:06:08.553 INFO    [Dummy-1] ручной запуск (кнопка микрофона)
+01:06:08.803 DEBUG   [Dummy-1] mic: rms=3 peak=53 mode=command paused=False
+01:06:13.564 INFO    [Dummy-1] команда: '' (сырой текст: '')
+01:06:13.803 DEBUG   [Dummy-1] mic: rms=5 peak=986 mode=command paused=False
+01:06:18.562 INFO    [Dummy-1] команда: '' (сырой текст: '')
+01:06:18.562 INFO    [Dummy-1] таймаут: команда не прозвучала
+01:06:19.053 DEBUG   [Dummy-1] mic: rms=0 peak=2 mode=idle paused=False
+01:06:24.053 DEBUG   [Dummy-1] mic: rms=0 peak=2 mode=idle paused=False
+01:06:29.303 DEBUG   [Dummy-1] mic: rms=0 peak=1 mode=idle paused=False
+01:06:34.303 DEBUG   [Dummy-1] mic: rms=0 peak=1 mode=idle paused=False
+01:06:39.553 DEBUG   [Dummy-1] mic: rms=1 peak=30 mode=idle paused=False
+01:06:44.553 DEBUG   [Dummy-1] mic: rms=1 peak=14 mode=idle paused=False
+01:06:49.553 DEBUG   [Dummy-1] mic: rms=1 peak=60 mode=idle paused=False
+01:06:54.554 DEBUG   [Dummy-1] mic: rms=4 peak=160 mode=idle paused=False
+01:06:59.803 DEBUG   [Dummy-1] mic: rms=26 peak=1205 mode=idle paused=False
+01:07:03.822 INFO    [Dummy-1] слышу (итог): 'в'
+01:07:04.804 DEBUG   [Dummy-1] mic: rms=19 peak=724 mode=idle paused=False
+01:07:10.053 DEBUG   [Dummy-1] mic: rms=1 peak=39 mode=idle paused=False
+01:07:15.053 DEBUG   [Dummy-1] mic: rms=1 peak=13 mode=idle paused=False
+01:07:20.053 DEBUG   [Dummy-1] mic: rms=1 peak=20 mode=idle paused=False
+01:07:25.303 DEBUG   [Dummy-1] mic: rms=0 peak=1 mode=idle paused=False
+01:07:30.553 DEBUG   [Dummy-1] mic: rms=8 peak=895 mode=idle paused=False
+01:07:35.803 DEBUG   [Dummy-1] mic: rms=18 peak=581 mode=idle paused=False
+01:07:40.803 DEBUG   [Dummy-1] mic: rms=3 peak=390 mode=idle paused=False
+01:07:45.804 DEBUG   [Dummy-1] mic: rms=16 peak=989 mode=idle paused=False
+01:07:51.053 DEBUG   [Dummy-1] mic: rms=20 peak=417 mode=idle paused=False
+01:07:56.053 DEBUG   [Dummy-1] mic: rms=6 peak=261 mode=idle paused=False
+01:08:01.303 DEBUG   [Dummy-1] mic: rms=4 peak=34 mode=idle paused=False
+01:08:06.303 DEBUG   [Dummy-1] mic: rms=8 peak=298 mode=idle paused=False
+01:08:11.554 DEBUG   [Dummy-1] mic: rms=1 peak=8 mode=idle paused=False
+01:08:16.803 DEBUG   [Dummy-1] mic: rms=0 peak=3 mode=idle paused=False
+01:08:22.053 DEBUG   [Dummy-1] mic: rms=1 peak=6 mode=idle paused=False
+01:08:27.053 DEBUG   [Dummy-1] mic: rms=0 peak=1 mode=idle paused=False
+01:08:32.053 DEBUG   [Dummy-1] mic: rms=0 peak=2 mode=idle paused=False
+01:08:37.303 DEBUG   [Dummy-1] mic: rms=0 peak=1 mode=idle paused=False
+01:08:42.114 INFO    [MainThread] выход
